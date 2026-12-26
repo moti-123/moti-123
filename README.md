@@ -117,21 +117,20 @@ My goal is to transform real-world problems into practical, data-driven solution
 </a>
 </p>
 
-### 02. DriftGuard — Data Drift Monitoring & Adaptive Retraining
+### 02. Predictive Maintenance AI — Industrial Failure Prediction System
 
-**An AI/ML-focused Final Year Project concept.**
+**An AI-powered web application that predicts machine failure from sensor readings.**
 
-The project focuses on model reliability and monitoring changes in incoming data.
+- Machine failure prediction with probability and risk gauge.
+- Comparison of Gradient Boosting, Random Forest and Neural Network models.
+- Feature engineering: temperature difference, power and strain.
+- LLM-based explanation of each prediction using Groq.
+- REST API built with FastAPI.
+- Deployed with Docker on Render.
 
-- Data drift detection.
-- Machine learning model monitoring.
-- Model reliability analysis.
-- Adaptive model retraining.
-- Improving model performance over time.
+**Technologies:** Python, FastAPI, Scikit-learn, NumPy, Pandas, Groq, HTML, CSS, JavaScript, Docker.
 
-**Focus:** Machine Learning, Data Science, Model Monitoring, Data Drift.
-
-*Project development and implementation in progress.*
+[![Source Code](https://img.shields.io/badge/SOURCE_CODE-GITHUB-00E5FF?style=for-the-badge&logo=github&labelColor=555555)](https://github.com/moti-123/predictive-maintenance-ai) [![Live Demo](https://img.shields.io/badge/LIVE_DEMO-RENDER-46E3B7?style=for-the-badge&logo=render&logoColor=white&labelColor=555555)](https://predictive-maintenance-ai-ro17.onrender.com/)
 
 ### 03. Retail AI Analytics
 
