@@ -132,7 +132,7 @@ My goal is to transform real-world problems into practical, data-driven solution
 
 [![Source Code](https://img.shields.io/badge/SOURCE_CODE-GITHUB-00E5FF?style=for-the-badge&logo=github&labelColor=555555)](https://github.com/moti-123/predictive-maintenance-ai) [![Live Demo](https://img.shields.io/badge/LIVE_DEMO-RENDER-46E3B7?style=for-the-badge&logo=render&logoColor=white&labelColor=555555)](https://predictive-maintenance-ai-ro17.onrender.com/)
 
-# Chat With Your Data 📊
+# 03 Chat With Your Data 📊
 
 Upload a CSV file, ask a question, and get a table, a chart and the SQL query used.
 
@@ -159,8 +159,7 @@ Get a free API key from console.groq.com and set it as `GROQ_API_KEY`.
 Column names, 3 sample rows and your question are sent to Groq.
 The AI can write a wrong query, so check the SQL shown with each answer.
 
-## Author
-Moti Ram
+[![Website Repository](https://img.shields.io/badge/WEBSITE_REPOSITORY-GITHUB-00E5FF?style=for-the-badge&logo=github&logoColor=white&labelColor=555555)](https://github.com/moti-123/chat-with-your-data)
 
 ### 04. Insightara-data — AI & Data Portfolio
 
