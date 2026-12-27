@@ -132,17 +132,35 @@ My goal is to transform real-world problems into practical, data-driven solution
 
 [![Source Code](https://img.shields.io/badge/SOURCE_CODE-GITHUB-00E5FF?style=for-the-badge&logo=github&labelColor=555555)](https://github.com/moti-123/predictive-maintenance-ai) [![Live Demo](https://img.shields.io/badge/LIVE_DEMO-RENDER-46E3B7?style=for-the-badge&logo=render&logoColor=white&labelColor=555555)](https://predictive-maintenance-ai-ro17.onrender.com/)
 
-### 03. Retail AI Analytics
+# Chat With Your Data 📊
 
-**Data analytics and machine learning for retail business intelligence.**
+Upload a CSV file, ask a question, and get a table, a chart and the SQL query used.
 
-- Retail data exploration and preprocessing.
-- Data cleaning and transformation.
-- Exploratory Data Analysis (EDA).
-- Business intelligence dashboards.
-- Machine learning-based analysis and recommendations.
+## Features
+- Ask questions about your own data
+- Automatic chart for simple two-column results
+- Download results as CSV
+- Read-only queries, so your data cannot be changed
 
-**Technologies:** Python, Pandas, NumPy, SQL, Excel, Power BI, Machine Learning.
+## Tech Stack
+Python, Streamlit, Pandas, SQLite, Groq LLM
+
+## How It Works
+Question → AI writes a SQL query → SQLite runs it → Table and chart
+
+## Run Locally
+```
+pip install -r requirements.txt
+streamlit run app.py
+```
+Get a free API key from console.groq.com and set it as `GROQ_API_KEY`.
+
+## Privacy and Limits
+Column names, 3 sample rows and your question are sent to Groq.
+The AI can write a wrong query, so check the SQL shown with each answer.
+
+## Author
+Moti Ram
 
 ### 04. Insightara-data — AI & Data Portfolio
 
